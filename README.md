@@ -1,54 +1,34 @@
 # Alain Richard
 
-Full-stack software engineer building reliable, domain-focused platforms across quality engineering, financial services, and agriculture.
+**Full-stack developer building practical web products, APIs, and AI-assisted tools.**
 
-I work across the system boundary: product workflows, web applications, APIs, data models, AI-assisted services, security controls, CI, and deployment. My recent work is focused on turning complex operational processes into maintainable software for teams in Rwanda and across Africa.
+I enjoy turning complex workflows into software that is clear to use and dependable to run. My projects span quality engineering, agriculture, financial services, and customer-facing websites.
 
-## Selected work
+## Featured projects
 
-### [QA OS](https://github.com/alainrichard/qa-os-full-system)
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [QA OS](https://github.com/alainrichard/qa-os-full-system) | Organizes software quality work across requirements, test design, execution, defects, and release readiness. | TypeScript, React, Node.js, FastAPI, PostgreSQL |
+| [AgriSync Africa](https://github.com/alainrichard/agrisync-africa) | Farm-management platform shaped around agricultural workflows in Africa. | Next.js, React, Express, PostgreSQL |
+| [SmartBank AI](https://github.com/alainrichard/SMARTBANK3) | Explores banking workflows, risk analysis, and multilingual customer experiences. | Next.js, TypeScript, Express, Python, scikit-learn |
+| [RenPointt Service](https://github.com/alainrichard/renpointt-website) | Responsive bilingual website for a cleaning company serving Stockholm. | HTML, CSS, JavaScript |
 
-An AI-assisted software quality platform covering requirements, test design and execution, defects, release readiness, regression selection, and quality analytics.
+## Focus
 
-`React` · `TypeScript` · `Node.js` · `Express` · `FastAPI` · `PostgreSQL` · `Docker`
+- Full-stack product development and REST APIs
+- Quality engineering, testing, and release workflows
+- Secure authentication, data models, and operational reliability
+- Applied AI with clear, useful product outcomes
 
-**Engineering highlights:** service-oriented architecture, role-based access control, traceability across the QA lifecycle, rules-based AI fallbacks, containerized local development, and automated CI/CD checks.
+## Toolkit
 
-### [AgriSync Africa](https://github.com/alainrichard/agrisync-africa)
+- **Frontend:** TypeScript, JavaScript, React, Next.js
+- **Backend:** Node.js, Express, Python, FastAPI
+- **Data:** PostgreSQL, scikit-learn
+- **Delivery:** Docker, GitHub Actions, automated testing
 
-A multilingual farm-management platform designed around Rwandan agricultural workflows, including farms, crops, livestock, inventory, finance, advisory, cooperatives, and reporting.
-
-`Next.js` · `React` · `Express` · `PostgreSQL` · `GitHub Actions`
-
-**Engineering highlights:** English/French/Kinyarwanda content, secure authentication and OTP flows, production-safe configuration, modular REST APIs, optional AI integration, and dependency auditing.
-
-### [SmartBank AI](https://github.com/alainrichard/SMARTBANK3)
-
-A banking platform that explores fraud detection, credit scoring, anomaly detection, operational workflows, and multilingual customer experiences.
-
-`Next.js` · `TypeScript` · `Express` · `Python` · `scikit-learn` · `PostgreSQL`
-
-**Engineering highlights:** separated web/API/AI services, role-based workflows, model-backed risk features, reporting, Docker-based development, and automated build checks.
-
-## How I engineer
-
-- Design systems around explicit domain boundaries and end-to-end user workflows.
-- Treat security, observability, configuration, and failure handling as product features.
-- Prefer maintainable APIs, typed interfaces, relational data models, and reproducible environments.
-- Use AI where it improves a workflow, with deterministic fallbacks and human review where appropriate.
-- Document setup, architecture, trade-offs, and verification so another engineer can operate the system.
-
-## Current toolkit
-
-**Frontend:** TypeScript, React, Next.js, Tailwind CSS  
-**Backend:** Node.js, Express, Python, FastAPI, Flask  
-**Data and AI:** PostgreSQL, scikit-learn, LLM integrations, retrieval-augmented workflows  
-**Delivery:** Docker, GitHub Actions, REST APIs, automated testing and dependency audits
-
-## Current focus
-
-Building production-minded software for quality engineering and operational platforms, with particular interest in applied AI, secure full-stack architecture, and tools that serve African markets.
+I value maintainable systems, thoughtful user experiences, and documentation that helps teams operate what they build.
 
 ---
 
-The best way to evaluate my work is to start with [QA OS](https://github.com/alainrichard/qa-os-full-system) or [AgriSync Africa](https://github.com/alainrichard/agrisync-africa).
+Thanks for stopping by. Explore the projects above to see what I'm working on.
