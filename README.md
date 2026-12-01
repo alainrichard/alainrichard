@@ -21,4 +21,10 @@ I build full-stack web applications, REST APIs, and tools for software quality. 
 - **Quality engineering** · Requirements traceability, test design and execution, defect tracking, and release readiness.
 - **Data and delivery** · PostgreSQL, Python, FastAPI, scikit-learn, Docker, and GitHub Actions.
 
+## Coursework and practice
+
+- [Car Service Management](https://github.com/alainrichard/node-and-react-CRUD-PROJECT) · React, Express, and MySQL practice project for vehicle and service records.
+- [Academic Registration](https://github.com/alainrichard/22956midexam) · Java and Spring Boot coursework covering academic units and courses.
+- [Gishushu Traffic Lights](https://github.com/alainrichard/22956-Gishushu-Traffic-Lights-state-diagram) · State machine model with timed vehicle and pedestrian phases.
+
 [Browse all public repositories](https://github.com/alainrichard?tab=repositories)
