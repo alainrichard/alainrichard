@@ -2,7 +2,7 @@
 
 **Full-Stack Development · Software Quality Engineering**
 
-I build full-stack web applications, REST APIs, and tools for software quality. My featured projects cover test management, farm operations, banking workflows, and bilingual web design.
+I build full-stack web applications, REST APIs, and tools for software quality. The projects below show how I approach test management, full-stack development, and customer-facing websites.
 
 ## Featured projects
 
@@ -12,6 +12,8 @@ I build full-stack web applications, REST APIs, and tools for software quality. 
 | [AgriSync Africa](https://github.com/alainrichard/agrisync-africa) | Farm management for Rwandan agriculture, with crop, livestock, and inventory workflows in English, French, and Kinyarwanda. | Next.js, React, Express, PostgreSQL |
 | [SmartBank AI](https://github.com/alainrichard/SMARTBANK3) | A full-stack banking prototype with a separate Python service for AI features. | Next.js, TypeScript, Express, Python, scikit-learn, PostgreSQL |
 | [RenPointt Service](https://github.com/alainrichard/renpointt-website) | A responsive English–Swedish service website with a quote request form and keyboard-accessible navigation. | HTML, CSS, JavaScript |
+| [MATTE Hardware](https://github.com/alainrichard/matte-hardware-php) | Hardware storefront and admin dashboard for managing products, inventory, orders, and quotes. | PHP, MariaDB, JavaScript |
+| [Chillos Ice Cream](https://github.com/alainrichard/chillos-Ice-Cream) | Ice cream storefront with menu search, a saved basket, and WhatsApp order requests. | HTML, CSS, JavaScript, GitHub Pages |
 
 ## Technical focus
 
