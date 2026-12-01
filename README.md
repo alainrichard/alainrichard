@@ -1,34 +1,22 @@
 # Alain Richard
 
-**Full-stack developer building practical web products, APIs, and AI-assisted tools.**
+**Full-Stack Development · Software Quality Engineering**
 
-I enjoy turning complex workflows into software that is clear to use and dependable to run. My projects span quality engineering, agriculture, financial services, and customer-facing websites.
+I build full-stack web applications, REST APIs, and tools for software quality. My featured projects cover test management, farm operations, banking workflows, and bilingual web design.
 
 ## Featured projects
 
-| Project | What it does | Built with |
+| Project | What it demonstrates | Stack |
 | --- | --- | --- |
-| [QA OS](https://github.com/alainrichard/qa-os-full-system) | Organizes software quality work across requirements, test design, execution, defects, and release readiness. | TypeScript, React, Node.js, FastAPI, PostgreSQL |
-| [AgriSync Africa](https://github.com/alainrichard/agrisync-africa) | Farm-management platform shaped around agricultural workflows in Africa. | Next.js, React, Express, PostgreSQL |
-| [SmartBank AI](https://github.com/alainrichard/SMARTBANK3) | Explores banking workflows, risk analysis, and multilingual customer experiences. | Next.js, TypeScript, Express, Python, scikit-learn |
-| [RenPointt Service](https://github.com/alainrichard/renpointt-website) | Responsive bilingual website for a cleaning company serving Stockholm. | HTML, CSS, JavaScript |
+| [QA OS](https://github.com/alainrichard/qa-os-full-system) | Connects requirements, test coverage, execution evidence, and defect tracking so teams can assess release readiness. | React, TypeScript, Express, FastAPI, PostgreSQL |
+| [AgriSync Africa](https://github.com/alainrichard/agrisync-africa) | Farm management for Rwandan agriculture, with crop, livestock, and inventory workflows in English, French, and Kinyarwanda. | Next.js, React, Express, PostgreSQL |
+| [SmartBank AI](https://github.com/alainrichard/SMARTBANK3) | A full-stack banking prototype with a separate Python service for AI features. | Next.js, TypeScript, Express, Python, scikit-learn, PostgreSQL |
+| [RenPointt Service](https://github.com/alainrichard/renpointt-website) | A responsive English–Swedish service website with a quote request form and keyboard-accessible navigation. | HTML, CSS, JavaScript |
 
-## Focus
+## Technical focus
 
-- Full-stack product development and REST APIs
-- Quality engineering, testing, and release workflows
-- Secure authentication, data models, and operational reliability
-- Applied AI with clear, useful product outcomes
+- **Web development** · React, Next.js, TypeScript, Node.js, and Express.
+- **Quality engineering** · Requirements traceability, test design and execution, defect tracking, and release readiness.
+- **Data and delivery** · PostgreSQL, Python, FastAPI, scikit-learn, Docker, and GitHub Actions.
 
-## Toolkit
-
-- **Frontend:** TypeScript, JavaScript, React, Next.js
-- **Backend:** Node.js, Express, Python, FastAPI
-- **Data:** PostgreSQL, scikit-learn
-- **Delivery:** Docker, GitHub Actions, automated testing
-
-I value maintainable systems, thoughtful user experiences, and documentation that helps teams operate what they build.
-
----
-
-Thanks for stopping by. Explore the projects above to see what I'm working on.
+[Browse all public repositories](https://github.com/alainrichard?tab=repositories)
